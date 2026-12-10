@@ -1,3 +1,5 @@
+![Ma bannière GitHub](bannière.png)
+
 # Bonjour, moi c'est Chloé !
 
 ## Technicienne Systèmes et Réseaux
