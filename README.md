@@ -94,3 +94,19 @@ C'est ici que vous retrouverez tous mes projets au fur et à mesure de leur réa
 ![Bash](https://img.shields.io/badge/Bash-392B25?style=for-the-badge&logo=gnubash&logoColor=white)
 - PowerShell
 - Bash
+
+---
+
+# Mes projets informatiques
+
+Vous retrouverez dans cet espace mes projets personnels, mes labs informatiques et leurs documentations.
+
+| Projet | Statut |
+|---|---|
+| Infrastructure informatique d'entreprise |
+| Administration Windows Server |
+| Administration Linux | À venir |
+| Sécurité et infrastructure réseau |
+| Sauvegarde et restauration |
+| Support informatique et Helpdesk |
+| Scripting et automatisation |
