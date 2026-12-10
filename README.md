@@ -99,14 +99,12 @@ C'est ici que vous retrouverez tous mes projets au fur et à mesure de leur réa
 
 # Mes projets informatiques
 
-Vous retrouverez dans cet espace mes projets personnels, mes labs informatiques et leurs documentations.
+Vous retrouverez dans cet espace mes projets personnels, mes labs informatiques et leurs documentations techniques.
 
-| Projet | Statut |
-|---|---|
-| Infrastructure informatique d'entreprise |
-| Administration Windows Server |
-| Administration Linux | À venir |
-| Sécurité et infrastructure réseau |
-| Sauvegarde et restauration |
-| Support informatique et Helpdesk |
-| Scripting et automatisation |
+- Infrastructure informatique d'entreprise
+- Administration Windows Server
+- Administration Linux
+- Sécurité et infrastructure réseau
+- Sauvegarde et restauration
+- Support informatique et Helpdesk
+- Scripting et automatisation
