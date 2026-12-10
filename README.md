@@ -108,3 +108,27 @@ Vous retrouverez dans cet espace mes projets personnels, mes labs informatiques 
 - Sauvegarde et restauration
 - Support informatique et Helpdesk
 - Scripting et automatisation
+
+---
+
+# Mes objectifs professionnels
+
+Depuis l'obtention de mon titre professionnel TSSR, une nouvelle aventure commence pour moi.
+
+En tant que technicienne junior, j'ai créé cet espace pour partager mes projets, documenter mes réalisations et mes découvertes.
+
+Mon objectif est de garder une trace de mon évolution et de permettre à ceux qui découvrent mon profil de connaître mon travail, ma curiosité et ma passion pour l'informatique.
+
+## Mes objectifs
+
+- Approfondir mes compétences en administration systèmes et réseaux.
+- Concevoir et administrer des infrastructures informatiques complètes.
+- Développer mes compétences en cybersécurité.
+- Approfondir les solutions de sauvegarde et de restauration.
+- Développer mes compétences en scripting.
+- Découvrir et expérimenter de nouvelles technologies.
+- Améliorer mes capacités de diagnostic et résolution d'incidents.
+- Documenter et partager mes réalisations.
+- Intégrer une équipe informatique auprès de laquelle je pourrai apprendre, évoluer et mettre en pratique mes compétences.
+
+**Ce GitHub va évoluer au fil de mes apprentissages et de mes expériences, tout comme moi. J'espère que vous prendrez plaisir à découvrir mes projets !**
