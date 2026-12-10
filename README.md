@@ -13,6 +13,12 @@ C'est ici que vous retrouverez tous mes projets au fur et à mesure de leur réa
 # Mes compétences techniques
 
 ### 💻 Administration systèmes
+![Windows](https://img.shields.io/badge/Windows-795548?style=for-the-badge&logo=windows&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-795548?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-795548?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-795548?style=for-the-badge&logo=linux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-795548?style=for-the-badge&logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-795548?style=for-the-badge&logo=ubuntu&logoColor=white)
 - Windows 10 / 11
 - Windows Server 2022
 - Active Directory
