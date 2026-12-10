@@ -5,7 +5,6 @@
 ## Technicienne Systèmes et Réseaux
 
 Je développe mes compétences en administration systèmes et réseaux, virtualisation, cybersécurité et support informatique.
-
 C'est ici que vous retrouverez tous mes projets au fur et à mesure de leur réalisation.
 
 ---
@@ -98,7 +97,6 @@ C'est ici que vous retrouverez tous mes projets au fur et à mesure de leur réa
 ---
 
 # Mes projets informatiques
-
 Vous retrouverez dans cet espace mes projets personnels, mes labs informatiques et leurs documentations techniques.
 
 - Infrastructure informatique d'entreprise
@@ -114,9 +112,7 @@ Vous retrouverez dans cet espace mes projets personnels, mes labs informatiques 
 # Mes objectifs professionnels
 
 Depuis l'obtention de mon titre professionnel TSSR, une nouvelle aventure commence pour moi.
-
 En tant que technicienne junior, j'ai créé cet espace pour partager mes projets, documenter mes réalisations et mes découvertes.
-
 Mon objectif est de garder une trace de mon évolution et de permettre à ceux qui découvrent mon profil de connaître mon travail, ma curiosité et ma passion pour l'informatique.
 
 ## Mes objectifs
@@ -132,3 +128,11 @@ Mon objectif est de garder une trace de mon évolution et de permettre à ceux q
 - Intégrer une équipe informatique auprès de laquelle je pourrai apprendre, évoluer et mettre en pratique mes compétences.
 
 **Ce GitHub va évoluer au fil de mes apprentissages et de mes expériences, tout comme moi. J'espère que vous prendrez plaisir à découvrir mes projets !**
+
+---
+
+# Restons en contact !
+N'hésitez pas à me contacter, que ce soit pour partager nos expériences, discuter de projets ou de nouvelles opportunités professionnelles, c'est avec plaisir que j'échangerai avec vous !
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-795548?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chloe-celse-938389208/)
+[![Email](https://img.shields.io/badge/Email-392B25?style=for-the-badge&logo=gmail&logoColor=white)](mailto:casachloepro@gmail.com)
